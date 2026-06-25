@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**kazuki-cat/kazuki-cat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My name is Kazuki Toshinai.
 
-Here are some ideas to get you started:
+Born in 1997 / From Aomori Prefecture, Japan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 I'm a self-taught web developer, learning by building.
+
+### 💫 Skills
+
+[![My Skills](https://skillicons.dev/icons?i=php,laravel,mysql,nuxtjs,vue,ts,js,html,css,tailwind,docker,aws,nginx,git,github,vscode,wordpress,ps,ai)](https://skillicons.dev)
+
+### 🧑‍💻 Personal Development
+
+**Natsudomari Fishing（夏泊釣り情報サービス）**
+
+ <img src="https://natsudomari-fishing.duckdns.org/ogp.png" alt="Natsudomari Fishing" width="400" />
+
+- Web: https://natsudomari-fishing.duckdns.org
+- GitHub: https://github.com/kazuki-cat/natsudomari-fishing
